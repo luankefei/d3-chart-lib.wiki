@@ -15,11 +15,11 @@
 
 一个图表由3部分组成，html代码段，js和样式。在使用默认样式的情况下，代码大致如下：
 
-`chart#map(data-name="worldMap")
+chart#map(data-name="worldMap")
 config(src="data/style.js")
 event(data-name="hover", data-type="highlight")
 component(data-name="axis")
 
-var map = document.getElementById('map')
-Y.init(map)
-`
+
+`var map = document.getElementById('map')
+Y.init(map)`
